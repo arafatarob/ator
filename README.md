@@ -1,25 +1,20 @@
-# Unique Attar & Perfume Shop (HTML, CSS, JavaScript)
+# Unique Attar & Perfume Shop
 
-Open `index.html` in a browser. No build step or server needed.
+This site uses plain HTML, CSS, and JavaScript. Open `index.html` in a browser; no build step is required.
 
 ## Files
-- `js/data.js`       shop settings, products, categories, reviews (edit this first)
-- `js/art.js`        placeholder bottle drawings
-- `js/store.js`      cart and wishlist (localStorage)
-- `js/components.js` header, footer, product card, icons
-- `js/pages.js`      all pages
-- `js/app.js`        routing, filters, popups, forms
-- `css/style.css`    design and responsive rules
+- `index.html` — page structure
+- `style.css` — styling and responsive rules
+- `script.js` — shop data, UI, pages, cart, wishlist, and interactions
 
 ## Before going live
-1. Logo: save it as `assets/logo.png`, then set `logo: 'assets/logo.png'` in `js/data.js`.
-2. Photos: save to `assets/`, then set each product's `image`.
-3. Replace sample prices, ratings, descriptions and reviews with real ones.
-4. Fill in phone, email, address, hours and social links.
-5. Write the shipping, returns, privacy and terms text (`help` in `js/pages.js`).
-6. Connect forms and payment: search for `TODO (BACKEND)` in `js/app.js`.
+1. Add your logo and product photos under `assets/`, then update `CONFIG.logo` and product `image` values in `script.js`.
+2. Replace sample prices, ratings, descriptions, and reviews.
+3. Fill in the phone, email, address, hours, and social links in `CONFIG`.
+4. Add your shipping, returns, privacy, and terms details in the `Pages.help` function.
+5. Connect forms and payment by replacing the `TODO (BACKEND)` section in `script.js`.
 
 ## Notes
-- 30ml and 100ml prices are calculated from the 50ml price (`SIZE_FACTOR` in `js/store.js`).
-- Fonts load from Google Fonts; offline, system fonts are used.
-- Icons are inline SVGs in the Lucide style.
+- 30ml and 100ml prices are calculated from the 50ml price using `SIZE_FACTOR` in `script.js`.
+- Fonts load from Google Fonts; system fonts are used offline.
+- Icons are inline SVGs.
